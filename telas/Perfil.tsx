@@ -76,13 +76,13 @@ const styles = StyleSheet.create({
     height: 150,
     borderRadius: 75,
     borderWidth: 3,
-    borderColor: '#D946A6',
+    borderColor: '#D12B64',
   },
   botaoCamera: {
     position: 'absolute',
     bottom: 0,
     right: 0,
-    backgroundColor: '#D946A6',
+    backgroundColor: '#D12B64',
     width: 50,
     height: 50,
     borderRadius: 25,
@@ -95,7 +95,7 @@ const styles = StyleSheet.create({
     marginBottom: 50,
   },
   label: {
-    color: '#D946A6',
+    color: '#D12B64',
     fontSize: 16,
     fontWeight: 'bold',
     marginTop: 20,
@@ -104,7 +104,7 @@ const styles = StyleSheet.create({
   input: {
     backgroundColor: '#FFFFFF',
     borderWidth: 2,
-    borderColor: '#D946A6',
+    borderColor: '#D12B64',
     borderRadius: 8,
     padding: 12,
     fontSize: 16,
@@ -112,7 +112,7 @@ const styles = StyleSheet.create({
     fontFamily: 'FontePadrao',
   },
   botaoSalvar: {
-    backgroundColor: '#D946A6',
+    backgroundColor: '#D12B64',
     paddingVertical: 14,
     borderRadius: 8,
     alignItems: 'center',

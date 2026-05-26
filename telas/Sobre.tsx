@@ -1,32 +1,33 @@
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, ScrollView, Image } from 'react-native';
+import { StyleSheet, Text, ScrollView, Image, View } from 'react-native';
+import { VideoView, useVideoPlayer } from 'expo-video';
 
 //Componente de Texto
 import Texto from '../componentes/Texto'
 
 export default function Sobre() {
-
   return (
     <ScrollView style={styles.container}>
 
-      <Image source={require('../assets/logo.png')} style={styles.logo} resizeMode="contain"/>
+      <Image source={require('../assets/logo.png')} style={styles.logo} resizeMode="contain" />
 
       <Texto estiloEspecifico={styles.titulo}>Jardim Secreto</Texto>
 
-      <Texto estiloEspecifico={styles.texto}>Bem-vindo ao Jardim Secreto, um refúgio de beleza e elegância! Nossa missão é transformar cada momento especial em uma experiência inesquecível através de flores cuidadosamente selecionadas e arranjos únicos.
-      {'\n'}{'\n'}
-      Cada buquê é confeccionado com muito amor e atenção aos detalhes, utilizando flores frescas de qualidade premium. Nossos floristas experientes trabalham diariamente para criar composições que expressam sentimentos e celebram os momentos mais importantes da sua vida.
-      {'\n'}{'\n'}
-      Do buquê romântico ao delicado, passando pelos alegres e sofisticados, temos a opção perfeita para cada ocasião. Aniversários, casamentos, pedidos especiais, reconhecimentos ou simplesmente para alegrar o dia de alguém querido.
-      {'\n'}{'\n'}
-      Todos os produtos são feitos com muito carinho e dedicação. Os atendimentos são realizados por WhatsApp e Instagram para sua comodidade.
-      {'\n'}{'\n'}
-      Visite nosso catálogo de produtos e encontre o buquê perfeito para expressar seus sentimentos!
+      <Texto estiloEspecifico={styles.texto}>
+        Bem-vindo ao Jardim Secreto! Nossa marca nasceu de uma linda história de amor: para expressar seus sentimentos, John cultivava as flores mais raras e delicadas para presentear Mary. Esse gesto de carinho transformou-se em um refúgio de beleza, onde cada pétala carrega uma promessa de afeto.
+        {'\n'}{'\n'}
+        Inspirados por esse romance, criamos buquês exclusivos com flores frescas de qualidade premium. Nossos arranjos são feitos para traduzir sentimentos e celebrar momentos especiais, como aniversários, casamentos ou um gesto espontâneo para alegrar o dia de quem você ama.
+        {'\n'}{'\n'}
+        Trabalhamos com carinho, dedicação e atendimento personalizado via WhatsApp e Instagram para sua maior comodidade.
+        {'\n'}{'\n'}
+        Visite nosso catálogo e encontre a composição perfeita para florescer a sua própria história!
       </Texto>
 
       <StatusBar style="light" animated />
 
-    </ScrollView>
+    </ScrollView >
+
+
   );
 }
 
@@ -37,7 +38,7 @@ const styles = StyleSheet.create({
     paddingHorizontal: 16,
   },
   titulo: {
-    color: '#D946A6',
+    color: '#D12B64',
     paddingVertical: 12,
     fontSize: 28,
     fontWeight: 'bold',
